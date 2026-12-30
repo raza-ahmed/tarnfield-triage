@@ -1,0 +1,34 @@
+{
+  "version": "v1",
+  "accepted": {
+    "industries": [
+      "light manufacturing",
+      "printing",
+      "warehousing",
+      "furniture",
+      "offices",
+      "retail"
+    ],
+    "buildingTypes": ["masonry", "steel", "fire-resistive"],
+    "states": {
+      "OH": "Ohio",
+      "IN": "Indiana",
+      "MI": "Michigan",
+      "PA": "Pennsylvania",
+      "IL": "Illinois"
+    }
+  },
+  "limits": {
+    "buildingAgeYears": 40,
+    "claimsCount": 3,
+    "claimsYears": 5
+  },
+  "rules": [
+    { "id": "R1", "wording": "Industry is not on the accepted list" },
+    { "id": "R2", "wording": "Any building type is not on the accepted list" },
+    { "id": "R3", "wording": "Any location is outside the accepted states" },
+    { "id": "R4", "wording": "Any building is over 40 years old and its wiring or roof has not been updated" },
+    { "id": "R5", "wording": "Any warehouse has no sprinklers" },
+    { "id": "R6", "wording": "3 or more claims in the last 5 years" }
+  ]
+}

@@ -2,7 +2,7 @@
 
 AI agents prepare each broker submission for Tarnfield Commercial Insurance, a fictional client. A person makes every decision.
 
-**Status:** Stage 1 of 6. The database, seeded people and append-only protection are in place. The agents and screens come next.
+**Status:** Stage 2 of 6. The database, the guide rules and the eight sample submissions are in place. The agents and screens come next.
 
 ## Run it locally
 
@@ -23,7 +23,22 @@ npm run lint
 npm run typecheck
 ```
 
-The database tests roll back everything they add.
+The database tests need the database settings above. They roll back everything they add.
+
+## Rules
+
+Plain code checks the appetite guide, adds up the locations, and works out who can decide. No AI is involved, so the same facts always give the same result.
+
+- [guide/v1.json](guide/v1.json) holds the accepted lists, the limits and the wording of each rule.
+- [lib/rules/](lib/rules/) holds the checks. `assess.ts` puts them together.
+
+## Sample submissions
+
+[samples/](samples/) has eight broker submissions, each with an email and real PDF or Excel files. All people, companies and addresses are fictional.
+
+[samples/expected.json](samples/expected.json) lists every value in them, where it appears, and the result the rules should give. The tests check it against the files.
+
+To write the files again, run `npm run samples`.
 
 ## How decisions are protected
 

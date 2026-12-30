@@ -1,0 +1,391 @@
+[
+  {
+    "folder": "01-delmar-print-works",
+    "broker": "Halden Brokerage",
+    "expected": {
+      "results": [
+        "ready_to_quote"
+      ],
+      "rulesReferred": [],
+      "gaps": [],
+      "insuredValueForAuthority": 18400000,
+      "role": "senior_underwriter",
+      "mustReferTo": null,
+      "possibleDuplicateOf": null
+    },
+    "values": [
+      {"field": "insured", "value": "Delmar Print Works", "document": "Delmar_Application.pdf", "page": 1, "snippet": "Delmar Print Works"},
+      {"field": "business", "value": "printing", "document": "Delmar_Application.pdf", "page": 1, "snippet": "Commercial printing and book binding"},
+      {"field": "insuredValue", "value": 18400000, "document": "Delmar_Application.pdf", "page": 1, "snippet": "$18,400,000"},
+      {"field": "startDate", "value": "2027-03-01", "document": "Delmar_Application.pdf", "page": 1, "snippet": "03/01/2027"},
+      {"field": "claims", "value": ["2024-02-11"], "document": "Delmar_Application.pdf", "page": 2, "snippet": "02/11/2024"},
+      {"field": "address", "building": 1, "value": "418 Hollis Avenue", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!B5", "snippet": "418 Hollis Avenue"},
+      {"field": "city", "building": 1, "value": "Dayton", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!C5", "snippet": "Dayton"},
+      {"field": "state", "building": 1, "value": "OH", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!D5", "snippet": "OH"},
+      {"field": "use", "building": 1, "value": "other", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!E5", "snippet": "Printing plant"},
+      {"field": "buildingType", "building": 1, "value": "masonry", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!F5", "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 1, "value": 1998, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!G5", "snippet": "1998"},
+      {"field": "wiringUpdated", "building": 1, "value": true, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!H5", "snippet": "2015"},
+      {"field": "roofUpdated", "building": 1, "value": true, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!I5", "snippet": "2018"},
+      {"field": "sprinklers", "building": 1, "value": true, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!J5", "snippet": "Yes"},
+      {"field": "value", "building": 1, "value": 7200000, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!K5", "snippet": "7200000"},
+      {"field": "address", "building": 2, "value": "77 Quarry Lane", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!B6", "snippet": "77 Quarry Lane"},
+      {"field": "city", "building": 2, "value": "Toledo", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!C6", "snippet": "Toledo"},
+      {"field": "state", "building": 2, "value": "OH", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!D6", "snippet": "OH"},
+      {"field": "use", "building": 2, "value": "other", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!E6", "snippet": "Printing plant"},
+      {"field": "buildingType", "building": 2, "value": "steel", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!F6", "snippet": "Steel"},
+      {"field": "yearBuilt", "building": 2, "value": 2006, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!G6", "snippet": "2006"},
+      {"field": "wiringUpdated", "building": 2, "value": false, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!H6", "snippet": "Original"},
+      {"field": "roofUpdated", "building": 2, "value": false, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!I6", "snippet": "Original"},
+      {"field": "sprinklers", "building": 2, "value": true, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!J6", "snippet": "Yes"},
+      {"field": "value", "building": 2, "value": 6100000, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!K6", "snippet": "6100000"},
+      {"field": "address", "building": 3, "value": "1306 Tanner Street", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!B7", "snippet": "1306 Tanner Street"},
+      {"field": "city", "building": 3, "value": "Akron", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!C7", "snippet": "Akron"},
+      {"field": "state", "building": 3, "value": "OH", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!D7", "snippet": "OH"},
+      {"field": "use", "building": 3, "value": "other", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!E7", "snippet": "Book bindery"},
+      {"field": "buildingType", "building": 3, "value": "masonry", "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!F7", "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 3, "value": 1979, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!G7", "snippet": "1979"},
+      {"field": "wiringUpdated", "building": 3, "value": true, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!H7", "snippet": "2012"},
+      {"field": "roofUpdated", "building": 3, "value": true, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!I7", "snippet": "2016"},
+      {"field": "sprinklers", "building": 3, "value": true, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!J7", "snippet": "Yes"},
+      {"field": "value", "building": 3, "value": 5100000, "document": "Delmar_Schedule_of_Locations.xlsx", "cell": "Locations!K7", "snippet": "5100000"}
+    ]
+  },
+  {
+    "folder": "02-tolland-furniture",
+    "broker": "Carrow Partners",
+    "expected": {
+      "results": [
+        "ready_to_quote"
+      ],
+      "rulesReferred": [],
+      "gaps": [],
+      "insuredValueForAuthority": 8200000,
+      "role": "underwriter",
+      "mustReferTo": null,
+      "possibleDuplicateOf": null
+    },
+    "values": [
+      {"field": "insured", "value": "Tolland Furniture", "document": "Tolland Furniture submission.pdf", "page": 1, "snippet": "Tolland Furniture"},
+      {"field": "business", "value": "furniture", "document": "Tolland Furniture submission.pdf", "page": 1, "snippet": "made and sold wooden furniture"},
+      {"field": "insuredValue", "value": 8200000, "document": "Tolland Furniture submission.pdf", "page": 1, "snippet": "$8,200,000"},
+      {"field": "startDate", "value": "2027-04-15", "document": "Tolland Furniture submission.pdf", "page": 1, "snippet": "April 15, 2027"},
+      {"field": "claims", "value": [], "document": "Tolland loss run.pdf", "page": 1, "snippet": "No claims reported in this period"},
+      {"field": "address", "building": 1, "value": "905 Weller Road", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "905 Weller Road"},
+      {"field": "city", "building": 1, "value": "Fort Wayne", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Fort Wayne"},
+      {"field": "state", "building": 1, "value": "IN", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Fort Wayne, Indiana"},
+      {"field": "use", "building": 1, "value": "other", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Workshop"},
+      {"field": "buildingType", "building": 1, "value": "masonry", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 1, "value": 2001, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "2001"},
+      {"field": "wiringUpdated", "building": 1, "value": true, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "2019 / 2019"},
+      {"field": "roofUpdated", "building": 1, "value": true, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "2019 / 2019"},
+      {"field": "sprinklers", "building": 1, "value": true, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Both buildings are fully sprinklered"},
+      {"field": "value", "building": 1, "value": 4300000, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "$4,300,000"},
+      {"field": "address", "building": 2, "value": "3320 Prairie Bend Drive", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "3320 Prairie Bend Drive"},
+      {"field": "city", "building": 2, "value": "Muncie", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Muncie"},
+      {"field": "state", "building": 2, "value": "IN", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Muncie, Indiana"},
+      {"field": "use", "building": 2, "value": "other", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Showroom"},
+      {"field": "buildingType", "building": 2, "value": "steel", "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Steel"},
+      {"field": "yearBuilt", "building": 2, "value": 2011, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "2011"},
+      {"field": "wiringUpdated", "building": 2, "value": false, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "No / No"},
+      {"field": "roofUpdated", "building": 2, "value": false, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "No / No"},
+      {"field": "sprinklers", "building": 2, "value": true, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "Both buildings are fully sprinklered"},
+      {"field": "value", "building": 2, "value": 3900000, "document": "Tolland Furniture submission.pdf", "page": 2, "snippet": "$3,900,000"}
+    ]
+  },
+  {
+    "folder": "03-kessler-machine-shop",
+    "broker": "Pike and Lowe",
+    "expected": {
+      "results": [
+        "needs_information"
+      ],
+      "rulesReferred": [],
+      "gaps": [
+        "Insured value: the broker states $9,600,000, but the locations add up to $10,400,000"
+      ],
+      "insuredValueForAuthority": 10400000,
+      "role": "senior_underwriter",
+      "mustReferTo": null,
+      "possibleDuplicateOf": null
+    },
+    "values": [
+      {"field": "insured", "value": "Kessler Machine Shop", "document": "Kessler summary.pdf", "page": 1, "snippet": "Kessler Machine Shop"},
+      {"field": "business", "value": "light manufacturing", "document": "Kessler summary.pdf", "page": 1, "snippet": "Machine shop making precision metal parts"},
+      {"field": "insuredValue", "value": 9600000, "document": "Kessler summary.pdf", "page": 1, "snippet": "$9,600,000"},
+      {"field": "startDate", "value": "2027-02-15", "document": "Kessler summary.pdf", "page": 1, "snippet": "February 15, 2027"},
+      {"field": "claims", "value": ["2023-08-17"], "document": "Kessler SOV.xlsx", "cell": "Loss history!A2", "snippet": "2023-08-17"},
+      {"field": "address", "building": 1, "value": "2100 Foundry Way", "document": "Kessler SOV.xlsx", "cell": "SOV!B2", "snippet": "2100 Foundry Way"},
+      {"field": "city", "building": 1, "value": "Grand Rapids", "document": "Kessler SOV.xlsx", "cell": "SOV!C2", "snippet": "Grand Rapids"},
+      {"field": "state", "building": 1, "value": "MI", "document": "Kessler SOV.xlsx", "cell": "SOV!D2", "snippet": "MI"},
+      {"field": "use", "building": 1, "value": "other", "document": "Kessler SOV.xlsx", "cell": "SOV!I2", "snippet": "Machine shop"},
+      {"field": "buildingType", "building": 1, "value": "steel", "document": "Kessler SOV.xlsx", "cell": "SOV!G2", "snippet": "Steel"},
+      {"field": "yearBuilt", "building": 1, "value": 1996, "document": "Kessler SOV.xlsx", "cell": "SOV!F2", "snippet": "1996"},
+      {"field": "wiringUpdated", "building": 1, "value": true, "document": "Kessler SOV.xlsx", "cell": "SOV!J2", "snippet": "2014"},
+      {"field": "roofUpdated", "building": 1, "value": true, "document": "Kessler SOV.xlsx", "cell": "SOV!K2", "snippet": "2017"},
+      {"field": "sprinklers", "building": 1, "value": true, "document": "Kessler SOV.xlsx", "cell": "SOV!H2", "snippet": "Y"},
+      {"field": "value", "building": 1, "value": 4800000, "document": "Kessler SOV.xlsx", "cell": "SOV!E2", "snippet": "4800000"},
+      {"field": "address", "building": 2, "value": "58 Marlin Court", "document": "Kessler SOV.xlsx", "cell": "SOV!B3", "snippet": "58 Marlin Court"},
+      {"field": "city", "building": 2, "value": "Lansing", "document": "Kessler SOV.xlsx", "cell": "SOV!C3", "snippet": "Lansing"},
+      {"field": "state", "building": 2, "value": "MI", "document": "Kessler SOV.xlsx", "cell": "SOV!D3", "snippet": "MI"},
+      {"field": "use", "building": 2, "value": "other", "document": "Kessler SOV.xlsx", "cell": "SOV!I3", "snippet": "Assembly"},
+      {"field": "buildingType", "building": 2, "value": "masonry", "document": "Kessler SOV.xlsx", "cell": "SOV!G3", "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 2, "value": 2004, "document": "Kessler SOV.xlsx", "cell": "SOV!F3", "snippet": "2004"},
+      {"field": "wiringUpdated", "building": 2, "value": false, "document": "Kessler SOV.xlsx", "cell": "SOV!J3", "snippet": "Orig"},
+      {"field": "roofUpdated", "building": 2, "value": false, "document": "Kessler SOV.xlsx", "cell": "SOV!K3", "snippet": "Orig"},
+      {"field": "sprinklers", "building": 2, "value": true, "document": "Kessler SOV.xlsx", "cell": "SOV!H3", "snippet": "Y"},
+      {"field": "value", "building": 2, "value": 3100000, "document": "Kessler SOV.xlsx", "cell": "SOV!E3", "snippet": "3100000"},
+      {"field": "address", "building": 3, "value": "731 Copper Street", "document": "Kessler SOV.xlsx", "cell": "SOV!B4", "snippet": "731 Copper Street"},
+      {"field": "city", "building": 3, "value": "Flint", "document": "Kessler SOV.xlsx", "cell": "SOV!C4", "snippet": "Flint"},
+      {"field": "state", "building": 3, "value": "MI", "document": "Kessler SOV.xlsx", "cell": "SOV!D4", "snippet": "MI"},
+      {"field": "use", "building": 3, "value": "other", "document": "Kessler SOV.xlsx", "cell": "SOV!I4", "snippet": "Metal finishing"},
+      {"field": "buildingType", "building": 3, "value": "fire-resistive", "document": "Kessler SOV.xlsx", "cell": "SOV!G4", "snippet": "Fire-resistive"},
+      {"field": "yearBuilt", "building": 3, "value": 2009, "document": "Kessler SOV.xlsx", "cell": "SOV!F4", "snippet": "2009"},
+      {"field": "wiringUpdated", "building": 3, "value": false, "document": "Kessler SOV.xlsx", "cell": "SOV!J4", "snippet": "Orig"},
+      {"field": "roofUpdated", "building": 3, "value": false, "document": "Kessler SOV.xlsx", "cell": "SOV!K4", "snippet": "Orig"},
+      {"field": "sprinklers", "building": 3, "value": true, "document": "Kessler SOV.xlsx", "cell": "SOV!H4", "snippet": "Y"},
+      {"field": "value", "building": 3, "value": 2500000, "document": "Kessler SOV.xlsx", "cell": "SOV!E4", "snippet": "2500000"}
+    ]
+  },
+  {
+    "folder": "04-benning-hotels",
+    "broker": "Carrow Partners",
+    "expected": {
+      "results": [
+        "must_refer"
+      ],
+      "rulesReferred": [
+        "R1"
+      ],
+      "gaps": [],
+      "insuredValueForAuthority": 32000000,
+      "role": "senior_underwriter",
+      "mustReferTo": "chief_underwriting_officer",
+      "possibleDuplicateOf": null
+    },
+    "values": [
+      {"field": "insured", "value": "Benning Hotels", "document": "Benning Hotels submission.pdf", "page": 1, "snippet": "Benning Hotels"},
+      {"field": "business", "value": "not on the list", "document": "Benning Hotels submission.pdf", "page": 1, "snippet": "owns and operates four full-service hotels"},
+      {"field": "insuredValue", "value": 32000000, "document": "Benning Hotels submission.pdf", "page": 1, "snippet": "$32,000,000"},
+      {"field": "startDate", "value": "2027-05-01", "document": "Benning Hotels submission.pdf", "page": 1, "snippet": "May 1, 2027"},
+      {"field": "claims", "value": ["2025-06-03"], "document": "Benning loss run.pdf", "page": 1, "snippet": "06/03/2025"},
+      {"field": "address", "building": 1, "value": "15 Harbor View Road", "document": "Benning property schedule.xlsx", "cell": "Property schedule!B4", "snippet": "15 Harbor View Road"},
+      {"field": "city", "building": 1, "value": "Erie", "document": "Benning property schedule.xlsx", "cell": "Property schedule!B5", "snippet": "Erie"},
+      {"field": "state", "building": 1, "value": "PA", "document": "Benning property schedule.xlsx", "cell": "Property schedule!B6", "snippet": "PA"},
+      {"field": "use", "building": 1, "value": "other", "document": "Benning property schedule.xlsx", "cell": "Property schedule!B7", "snippet": "Hotel"},
+      {"field": "buildingType", "building": 1, "value": "fire-resistive", "document": "Benning property schedule.xlsx", "cell": "Property schedule!B8", "snippet": "Fire-resistive"},
+      {"field": "yearBuilt", "building": 1, "value": 2003, "document": "Benning property schedule.xlsx", "cell": "Property schedule!B9", "snippet": "2003"},
+      {"field": "wiringUpdated", "building": 1, "value": false, "document": "Benning property schedule.xlsx", "cell": "Property schedule!B10", "snippet": "No"},
+      {"field": "roofUpdated", "building": 1, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!B11", "snippet": "2021"},
+      {"field": "sprinklers", "building": 1, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!B12", "snippet": "Yes"},
+      {"field": "value", "building": 1, "value": 9500000, "document": "Benning property schedule.xlsx", "cell": "Property schedule!B14", "snippet": "9500000"},
+      {"field": "address", "building": 2, "value": "240 Lackawanna Place", "document": "Benning property schedule.xlsx", "cell": "Property schedule!C4", "snippet": "240 Lackawanna Place"},
+      {"field": "city", "building": 2, "value": "Scranton", "document": "Benning property schedule.xlsx", "cell": "Property schedule!C5", "snippet": "Scranton"},
+      {"field": "state", "building": 2, "value": "PA", "document": "Benning property schedule.xlsx", "cell": "Property schedule!C6", "snippet": "PA"},
+      {"field": "use", "building": 2, "value": "other", "document": "Benning property schedule.xlsx", "cell": "Property schedule!C7", "snippet": "Hotel"},
+      {"field": "buildingType", "building": 2, "value": "masonry", "document": "Benning property schedule.xlsx", "cell": "Property schedule!C8", "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 2, "value": 1994, "document": "Benning property schedule.xlsx", "cell": "Property schedule!C9", "snippet": "1994"},
+      {"field": "wiringUpdated", "building": 2, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!C10", "snippet": "2016"},
+      {"field": "roofUpdated", "building": 2, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!C11", "snippet": "2016"},
+      {"field": "sprinklers", "building": 2, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!C12", "snippet": "Yes"},
+      {"field": "value", "building": 2, "value": 8200000, "document": "Benning property schedule.xlsx", "cell": "Property schedule!C14", "snippet": "8200000"},
+      {"field": "address", "building": 3, "value": "88 Front Bridge Street", "document": "Benning property schedule.xlsx", "cell": "Property schedule!D4", "snippet": "88 Front Bridge Street"},
+      {"field": "city", "building": 3, "value": "Harrisburg", "document": "Benning property schedule.xlsx", "cell": "Property schedule!D5", "snippet": "Harrisburg"},
+      {"field": "state", "building": 3, "value": "PA", "document": "Benning property schedule.xlsx", "cell": "Property schedule!D6", "snippet": "PA"},
+      {"field": "use", "building": 3, "value": "other", "document": "Benning property schedule.xlsx", "cell": "Property schedule!D7", "snippet": "Hotel"},
+      {"field": "buildingType", "building": 3, "value": "fire-resistive", "document": "Benning property schedule.xlsx", "cell": "Property schedule!D8", "snippet": "Fire-resistive"},
+      {"field": "yearBuilt", "building": 3, "value": 2010, "document": "Benning property schedule.xlsx", "cell": "Property schedule!D9", "snippet": "2010"},
+      {"field": "wiringUpdated", "building": 3, "value": false, "document": "Benning property schedule.xlsx", "cell": "Property schedule!D10", "snippet": "No"},
+      {"field": "roofUpdated", "building": 3, "value": false, "document": "Benning property schedule.xlsx", "cell": "Property schedule!D11", "snippet": "No"},
+      {"field": "sprinklers", "building": 3, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!D12", "snippet": "Yes"},
+      {"field": "value", "building": 3, "value": 7400000, "document": "Benning property schedule.xlsx", "cell": "Property schedule!D14", "snippet": "7400000"},
+      {"field": "address", "building": 4, "value": "1702 Orchard Hill Road", "document": "Benning property schedule.xlsx", "cell": "Property schedule!E4", "snippet": "1702 Orchard Hill Road"},
+      {"field": "city", "building": 4, "value": "Allentown", "document": "Benning property schedule.xlsx", "cell": "Property schedule!E5", "snippet": "Allentown"},
+      {"field": "state", "building": 4, "value": "PA", "document": "Benning property schedule.xlsx", "cell": "Property schedule!E6", "snippet": "PA"},
+      {"field": "use", "building": 4, "value": "other", "document": "Benning property schedule.xlsx", "cell": "Property schedule!E7", "snippet": "Hotel"},
+      {"field": "buildingType", "building": 4, "value": "masonry", "document": "Benning property schedule.xlsx", "cell": "Property schedule!E8", "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 4, "value": 1999, "document": "Benning property schedule.xlsx", "cell": "Property schedule!E9", "snippet": "1999"},
+      {"field": "wiringUpdated", "building": 4, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!E10", "snippet": "2020"},
+      {"field": "roofUpdated", "building": 4, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!E11", "snippet": "2018"},
+      {"field": "sprinklers", "building": 4, "value": true, "document": "Benning property schedule.xlsx", "cell": "Property schedule!E12", "snippet": "Yes"},
+      {"field": "value", "building": 4, "value": 6900000, "document": "Benning property schedule.xlsx", "cell": "Property schedule!E14", "snippet": "6900000"}
+    ]
+  },
+  {
+    "folder": "05-orrin-cold-storage",
+    "broker": "Halden Brokerage",
+    "expected": {
+      "results": [
+        "must_refer"
+      ],
+      "rulesReferred": [
+        "R5"
+      ],
+      "gaps": [],
+      "insuredValueForAuthority": 7500000,
+      "role": "underwriter",
+      "mustReferTo": "senior_underwriter",
+      "possibleDuplicateOf": null
+    },
+    "values": [
+      {"field": "insured", "value": "Orrin Cold Storage", "document": "Orrin_Application.pdf", "page": 1, "snippet": "Orrin Cold Storage"},
+      {"field": "business", "value": "warehousing", "document": "Orrin_Application.pdf", "page": 1, "snippet": "Refrigerated warehousing for food distributors"},
+      {"field": "insuredValue", "value": 7500000, "document": "Orrin_Application.pdf", "page": 1, "snippet": "$7,500,000"},
+      {"field": "startDate", "value": "2027-03-15", "document": "Orrin_Application.pdf", "page": 1, "snippet": "03/15/2027"},
+      {"field": "claims", "value": [], "document": "Orrin_Claims_Letter.pdf", "page": 1, "snippet": "no claims have been made under this policy"},
+      {"field": "address", "building": 1, "value": "4900 Rail Spur Road", "document": "Orrin_Application.pdf", "page": 1, "snippet": "4900 Rail Spur Road"},
+      {"field": "city", "building": 1, "value": "Joliet", "document": "Orrin_Application.pdf", "page": 1, "snippet": "Joliet"},
+      {"field": "state", "building": 1, "value": "IL", "document": "Orrin_Application.pdf", "page": 1, "snippet": "Joliet, Illinois"},
+      {"field": "use", "building": 1, "value": "warehouse", "document": "Orrin_Application.pdf", "page": 1, "snippet": "Refrigerated warehouse"},
+      {"field": "buildingType", "building": 1, "value": "steel", "document": "Orrin_Application.pdf", "page": 1, "snippet": "Steel"},
+      {"field": "yearBuilt", "building": 1, "value": 2004, "document": "Orrin_Application.pdf", "page": 1, "snippet": "2004"},
+      {"field": "wiringUpdated", "building": 1, "value": true, "document": "Orrin_Application.pdf", "page": 1, "snippet": "2019"},
+      {"field": "roofUpdated", "building": 1, "value": true, "document": "Orrin_Application.pdf", "page": 1, "snippet": "2021"},
+      {"field": "sprinklers", "building": 1, "value": false, "document": "Orrin_Application.pdf", "page": 1, "snippet": "None"},
+      {"field": "value", "building": 1, "value": 7500000, "document": "Orrin_Application.pdf", "page": 1, "snippet": "$7,500,000"}
+    ]
+  },
+  {
+    "folder": "06-ridgeway-foods",
+    "broker": "Halden Brokerage",
+    "expected": {
+      "results": [
+        "must_refer",
+        "needs_information"
+      ],
+      "rulesReferred": [
+        "R1"
+      ],
+      "gaps": [
+        "Year built for 27 Depot Street, Lima"
+      ],
+      "insuredValueForAuthority": 6800000,
+      "role": "underwriter",
+      "mustReferTo": "senior_underwriter",
+      "possibleDuplicateOf": null
+    },
+    "values": [
+      {"field": "insured", "value": "Ridgeway Foods", "document": "Ridgeway_Application.pdf", "page": 1, "snippet": "Ridgeway Foods"},
+      {"field": "business", "value": "not on the list", "document": "Ridgeway_Application.pdf", "page": 1, "snippet": "Food processing: sauces, soups and prepared meals"},
+      {"field": "insuredValue", "value": 6800000, "document": "Ridgeway_Application.pdf", "page": 1, "snippet": "$6,800,000"},
+      {"field": "startDate", "value": "2027-04-01", "document": "Ridgeway_Application.pdf", "page": 1, "snippet": "04/01/2027"},
+      {"field": "claims", "value": [], "document": "Ridgeway_Loss_Run.pdf", "page": 1, "snippet": "No claims reported in this period"},
+      {"field": "address", "building": 1, "value": "610 Millrace Road", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!B5", "snippet": "610 Millrace Road"},
+      {"field": "city", "building": 1, "value": "Mansfield", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!C5", "snippet": "Mansfield"},
+      {"field": "state", "building": 1, "value": "OH", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!D5", "snippet": "OH"},
+      {"field": "use", "building": 1, "value": "other", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!E5", "snippet": "Food processing plant"},
+      {"field": "buildingType", "building": 1, "value": "masonry", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!F5", "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 1, "value": 2002, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!G5", "snippet": "2002"},
+      {"field": "wiringUpdated", "building": 1, "value": true, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!H5", "snippet": "2018"},
+      {"field": "roofUpdated", "building": 1, "value": true, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!I5", "snippet": "2020"},
+      {"field": "sprinklers", "building": 1, "value": true, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!J5", "snippet": "Yes"},
+      {"field": "value", "building": 1, "value": 4100000, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!K5", "snippet": "4100000"},
+      {"field": "address", "building": 2, "value": "27 Depot Street", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!B6", "snippet": "27 Depot Street"},
+      {"field": "city", "building": 2, "value": "Lima", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!C6", "snippet": "Lima"},
+      {"field": "state", "building": 2, "value": "OH", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!D6", "snippet": "OH"},
+      {"field": "use", "building": 2, "value": "other", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!E6", "snippet": "Packing plant"},
+      {"field": "buildingType", "building": 2, "value": "steel", "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!F6", "snippet": "Steel"},
+      {"field": "yearBuilt", "building": 2, "value": null},
+      {"field": "wiringUpdated", "building": 2, "value": true, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!H6", "snippet": "2017"},
+      {"field": "roofUpdated", "building": 2, "value": true, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!I6", "snippet": "2017"},
+      {"field": "sprinklers", "building": 2, "value": true, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!J6", "snippet": "Yes"},
+      {"field": "value", "building": 2, "value": 2700000, "document": "Ridgeway_Schedule_of_Locations.xlsx", "cell": "Locations!K6", "snippet": "2700000"}
+    ]
+  },
+  {
+    "folder": "07-marlow-distribution",
+    "broker": "Pike and Lowe",
+    "expected": {
+      "results": [
+        "needs_information"
+      ],
+      "rulesReferred": [],
+      "gaps": [
+        "Claims history"
+      ],
+      "insuredValueForAuthority": 9300000,
+      "role": "underwriter",
+      "mustReferTo": null,
+      "possibleDuplicateOf": null
+    },
+    "values": [
+      {"field": "insured", "value": "Marlow Distribution", "document": "Marlow summary.pdf", "page": 1, "snippet": "Marlow Distribution"},
+      {"field": "business", "value": "warehousing", "document": "Marlow summary.pdf", "page": 1, "snippet": "Warehousing and distribution of household goods"},
+      {"field": "insuredValue", "value": 9300000, "document": "Marlow summary.pdf", "page": 1, "snippet": "$9,300,000"},
+      {"field": "startDate", "value": "2027-02-01", "document": "Marlow summary.pdf", "page": 1, "snippet": "February 1, 2027"},
+      {"field": "claims", "value": null},
+      {"field": "address", "building": 1, "value": "3800 Commerce Loop", "document": "Marlow SOV.xlsx", "cell": "SOV!B2", "snippet": "3800 Commerce Loop"},
+      {"field": "city", "building": 1, "value": "Columbus", "document": "Marlow SOV.xlsx", "cell": "SOV!C2", "snippet": "Columbus"},
+      {"field": "state", "building": 1, "value": "OH", "document": "Marlow SOV.xlsx", "cell": "SOV!D2", "snippet": "OH"},
+      {"field": "use", "building": 1, "value": "warehouse", "document": "Marlow SOV.xlsx", "cell": "SOV!I2", "snippet": "Warehouse"},
+      {"field": "buildingType", "building": 1, "value": "steel", "document": "Marlow SOV.xlsx", "cell": "SOV!G2", "snippet": "Steel"},
+      {"field": "yearBuilt", "building": 1, "value": 2015, "document": "Marlow SOV.xlsx", "cell": "SOV!F2", "snippet": "2015"},
+      {"field": "wiringUpdated", "building": 1, "value": false, "document": "Marlow SOV.xlsx", "cell": "SOV!J2", "snippet": "Orig"},
+      {"field": "roofUpdated", "building": 1, "value": false, "document": "Marlow SOV.xlsx", "cell": "SOV!K2", "snippet": "Orig"},
+      {"field": "sprinklers", "building": 1, "value": true, "document": "Marlow SOV.xlsx", "cell": "SOV!H2", "snippet": "Y"},
+      {"field": "value", "building": 1, "value": 5600000, "document": "Marlow SOV.xlsx", "cell": "SOV!E2", "snippet": "5600000"},
+      {"field": "address", "building": 2, "value": "1450 Tiffin Bend Road", "document": "Marlow SOV.xlsx", "cell": "SOV!B3", "snippet": "1450 Tiffin Bend Road"},
+      {"field": "city", "building": 2, "value": "Findlay", "document": "Marlow SOV.xlsx", "cell": "SOV!C3", "snippet": "Findlay"},
+      {"field": "state", "building": 2, "value": "OH", "document": "Marlow SOV.xlsx", "cell": "SOV!D3", "snippet": "OH"},
+      {"field": "use", "building": 2, "value": "warehouse", "document": "Marlow SOV.xlsx", "cell": "SOV!I3", "snippet": "Warehouse"},
+      {"field": "buildingType", "building": 2, "value": "masonry", "document": "Marlow SOV.xlsx", "cell": "SOV!G3", "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 2, "value": 1999, "document": "Marlow SOV.xlsx", "cell": "SOV!F3", "snippet": "1999"},
+      {"field": "wiringUpdated", "building": 2, "value": true, "document": "Marlow SOV.xlsx", "cell": "SOV!J3", "snippet": "2013"},
+      {"field": "roofUpdated", "building": 2, "value": true, "document": "Marlow SOV.xlsx", "cell": "SOV!K3", "snippet": "2019"},
+      {"field": "sprinklers", "building": 2, "value": true, "document": "Marlow SOV.xlsx", "cell": "SOV!H3", "snippet": "Y"},
+      {"field": "value", "building": 2, "value": 3700000, "document": "Marlow SOV.xlsx", "cell": "SOV!E3", "snippet": "3700000"}
+    ]
+  },
+  {
+    "folder": "08-delmar-print-works-llc",
+    "broker": "Pike and Lowe",
+    "expected": {
+      "results": [
+        "ready_to_quote"
+      ],
+      "rulesReferred": [],
+      "gaps": [],
+      "insuredValueForAuthority": 18400000,
+      "role": "senior_underwriter",
+      "mustReferTo": null,
+      "possibleDuplicateOf": "01-delmar-print-works"
+    },
+    "values": [
+      {"field": "insured", "value": "Delmar Print Works LLC", "document": "Delmar Print Works LLC summary.pdf", "page": 1, "snippet": "Delmar Print Works LLC"},
+      {"field": "business", "value": "printing", "document": "Delmar Print Works LLC summary.pdf", "page": 1, "snippet": "Commercial printer"},
+      {"field": "insuredValue", "value": 18400000, "document": "Delmar Print Works LLC summary.pdf", "page": 1, "snippet": "$18,400,000"},
+      {"field": "startDate", "value": "2027-03-01", "document": "Delmar Print Works LLC summary.pdf", "page": 1, "snippet": "March 1, 2027"},
+      {"field": "claims", "value": ["2024-02-11"], "document": "Delmar Print Works LLC summary.pdf", "page": 1, "snippet": "February 11, 2024"},
+      {"field": "address", "building": 1, "value": "418 Hollis Ave", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "418 Hollis Ave, Dayton OH"},
+      {"field": "city", "building": 1, "value": "Dayton", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "418 Hollis Ave, Dayton OH"},
+      {"field": "state", "building": 1, "value": "OH", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "418 Hollis Ave, Dayton OH"},
+      {"field": "use", "building": 1, "value": "other", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Printing"},
+      {"field": "buildingType", "building": 1, "value": "masonry", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 1, "value": 1998, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "1998"},
+      {"field": "wiringUpdated", "building": 1, "value": true, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "2015 / 2018"},
+      {"field": "roofUpdated", "building": 1, "value": true, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "2015 / 2018"},
+      {"field": "sprinklers", "building": 1, "value": true, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Y $7,200,000"},
+      {"field": "value", "building": 1, "value": 7200000, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "$7,200,000"},
+      {"field": "address", "building": 2, "value": "77 Quarry Ln", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "77 Quarry Ln, Toledo OH"},
+      {"field": "city", "building": 2, "value": "Toledo", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "77 Quarry Ln, Toledo OH"},
+      {"field": "state", "building": 2, "value": "OH", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "77 Quarry Ln, Toledo OH"},
+      {"field": "use", "building": 2, "value": "other", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Printing"},
+      {"field": "buildingType", "building": 2, "value": "steel", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Steel"},
+      {"field": "yearBuilt", "building": 2, "value": 2006, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "2006"},
+      {"field": "wiringUpdated", "building": 2, "value": false, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "No / No"},
+      {"field": "roofUpdated", "building": 2, "value": false, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "No / No"},
+      {"field": "sprinklers", "building": 2, "value": true, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Y $6,100,000"},
+      {"field": "value", "building": 2, "value": 6100000, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "$6,100,000"},
+      {"field": "address", "building": 3, "value": "1306 Tanner St", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "1306 Tanner St, Akron OH"},
+      {"field": "city", "building": 3, "value": "Akron", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "1306 Tanner St, Akron OH"},
+      {"field": "state", "building": 3, "value": "OH", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "1306 Tanner St, Akron OH"},
+      {"field": "use", "building": 3, "value": "other", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Bindery"},
+      {"field": "buildingType", "building": 3, "value": "masonry", "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Masonry"},
+      {"field": "yearBuilt", "building": 3, "value": 1979, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "1979"},
+      {"field": "wiringUpdated", "building": 3, "value": true, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "2012 / 2016"},
+      {"field": "roofUpdated", "building": 3, "value": true, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "2012 / 2016"},
+      {"field": "sprinklers", "building": 3, "value": true, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "Y $5,100,000"},
+      {"field": "value", "building": 3, "value": 5100000, "document": "Delmar Print Works LLC summary.pdf", "page": 2, "snippet": "$5,100,000"}
+    ]
+  }
+]
